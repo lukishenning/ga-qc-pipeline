@@ -1,0 +1,31 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# Data files (too large for Git)
+*.rds
+*.h5
+*.hdf5
+
+# Output figures
+*.png
+*.pdf
+*.jpg
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*~
+*.tmp
+
+# Large CSV files
+*.csv
+
+# Environment
+.env
